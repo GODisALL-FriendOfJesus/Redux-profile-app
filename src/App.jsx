@@ -1,12 +1,17 @@
 import React from "react";
-import Profile from "../src/userstate/Profile";
-import Login from "../src/components/Login";
-
+import Profile from "../src/components/Login";
+import Login from "../src/userstate/Profile";
 function App() {
   return (
-    <div>
-      <Profile />
-      <Login />
+    <div className="app-container">
+      <div className="app-layout">
+        <div className="card">
+          <Profile />
+        </div>
+        <div className="card">
+          <Login />
+        </div>
+      </div>
     </div>
   );
 }
